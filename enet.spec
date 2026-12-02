@@ -6,12 +6,12 @@ Summary:	Simple and robust network communication layer on top of UDP
 
 Name:		enet
 Version:	1.3.18
-Release:	1
+Release:	2
 Source0:	https://enet.bespin.org/download/%{name}-%{version}.tar.gz
 Source100:	enet.rpmlintrc
 License:	BSD
 Group:		System/Libraries
-URL:		https://enet.bespin.org
+URL:		http://enet.bespin.org/
 
 BuildRequires:	autoconf
 BuildRequires:	automake
